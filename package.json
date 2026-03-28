@@ -1,0 +1,15 @@
+{
+  "name": "redis-demo",
+  "version": "1.0.0",
+  "author": "babytutu <babytutu@live.com>",
+  "license": "MIT",
+  "homepage": "https://babytutu.github.io",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "redis": "^5.11.0"
+  }
+}
